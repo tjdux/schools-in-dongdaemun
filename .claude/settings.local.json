@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:www.ddm.go.kr)",
+      "WebFetch(domain:ko.wikipedia.org)",
+      "WebFetch(domain:1.dressup1000.com)",
+      "WebFetch(domain:data.seoul.go.kr)",
+      "WebFetch(domain:www.data.go.kr)",
+      "WebFetch(domain:open.neis.go.kr)",
+      "WebFetch(domain:nominatim.openstreetmap.org)",
+      "WebFetch(domain:www.latlong.net)",
+      "WebFetch(domain:overpass-api.de)",
+      "Bash(cd:*)",
+      "WebFetch(domain:namu.wiki)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:en.namu.wiki)",
+      "WebFetch(domain:www.findlatitudeandlongitude.com)"
+    ]
+  }
+}

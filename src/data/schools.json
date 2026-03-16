@@ -1,0 +1,180 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "경희초등학교", "type": "초", "name_en": "Kyunghee Elementary School", "address": "경희대로 26, 동대문구" },
+      "geometry": { "type": "Point", "coordinates": [127.04913186200193, 37.59494493171306] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "삼육초등학교", "type": "초", "name_en": "Seoul Samyuk Elementary School", "address": "회기로10길 63, 동대문구" },
+      "geometry": { "type": "Point", "coordinates": [127.04823095713628, 37.58947177726808] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "용두초등학교", "type": "초", "name_en": "Seoul Yongdu Elementary School", "address": "천호대로13길 43, 동대문구" },
+      "geometry": { "type": "Point", "coordinates": [127.03112828944737, 37.575746386356606] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "이문초등학교", "type": "초", "name_en": "Seoul Imun Elementary School", "address": "신이문로 16, 동대문구" },
+      "geometry": { "type": "Point", "coordinates": [127.064334053010689, 37.602267185468314] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "종암초등학교", "type": "초", "name_en": "Seoul Jongam Elementary School", "address": "무학로44길 25, 동대문구" },
+      "geometry": { "type": "Point", "coordinates": [127.03145629817452, 37.58180097936655] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "청량초등학교", "type": "초", "name_en": "Seoul Cheongnyang Elementary School", "address": "회기로25길 31, 동대문구" },
+      "geometry": { "type": "Point", "coordinates": [127.055908478798, 37.5923093987643] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "홍릉초등학교", "type": "초", "name_en": "Seoul Hongneung Elementary School", "address": "회기로 90, 동대문구" },
+      "geometry": { "type": "Point", "coordinates": [127.047705124334, 37.5906875196186] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "휘봉초등학교", "type": "초", "name_en": "Seoul Hongneung Elementary School", "address": "회기로 90, 동대문구" },
+      "geometry": { "type": "Point", "coordinates": [127.070041638322, 37.5856764110055] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "홍파초등학교", "type": "초", "name_en": "Seoul Hongpa Elementary School", "address": "고산자로 518, 동대문구" },
+      "geometry": { "type": "Point", "coordinates": [127.039414975087, 37.586120384461] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "휘경초등학교", "type": "초", "name_en": "Seoul Hwigyeong Elementary School", "address": "망우로6길 48, 동대문구" },
+      "geometry": { "type": "Point", "coordinates": [127.057916891964, 37.5856754144498] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "경희중학교", "type": "중", "name_en": "Kyunghee Middle School", "address": "경희대로 26, 동대문구" },
+      "geometry": { "type": "Point", "coordinates": [127.05525441228023, 37.59427099088788] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "경희여자중학교", "type": "중", "name_en": "Kyunghee Girls Middle School", "address": "경희대로 26, 동대문구" },
+      "geometry": { "type": "Point", "coordinates": [127.05145857585352, 37.594615078337696] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "대광중학교", "type": "중", "name_en": "Daegwang Middle School", "address": "안암로 6, 동대문구" },
+      "geometry": { "type": "Point", "coordinates": [127.02476431913614, 37.578549985192424] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "성일중학교", "type": "중", "name_en": "Seongil Middle School", "address": "왕산로23길 55, 동대문구" },
+      "geometry": { "type": "Point", "coordinates": [127.0338, 37.5813] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "전동중학교", "type": "중", "name_en": "Jeondong Middle School", "address": "장안벚꽃로 291, 동대문구" },
+      "geometry": { "type": "Point", "coordinates": [127.07108437659844, 37.585428284934416] }
+    },
+        {
+      "type": "Feature",
+      "properties": { "name": "정화여자중학교", "type": "중", "name_en": "Jeonghwa Girls Middle School", "address": "홍릉로15길 50, 동대문구" },
+      "geometry": { "type": "Point", "coordinates": [127.04060594947696, 37.58552379374798] }
+    },
+        {
+      "type": "Feature",
+      "properties": { "name": "청량중학교", "type": "중", "name_en": "Cheongnyang Middle School", "address": "왕산로 301, 동대문구" },
+      "geometry": { "type": "Point", "coordinates": [127.05136034786324, 37.58761441254949] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "휘경중학교", "type": "중", "name_en": "Hwigyeong Middle School", "address": "망우로18나길 20, 동대문구" },
+      "geometry": { "type": "Point", "coordinates": [127.061746113577, 37.5870929876308] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "휘경여자중학교", "type": "중", "name_en": "Hwigyeong Girls Middle School", "address": "한천로 247, 동대문구" },
+      "geometry": { "type": "Point", "coordinates": [127.06772460717553, 37.582299309248675] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "경희고등학교", "type": "고", "name_en": "Kyunghee High School", "address": "경희대로 26, 동대문구" },
+      "geometry": { "type": "Point", "coordinates": [127.05522074227667, 37.59463139798821] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "경희여자고등학교", "type": "고", "name_en": "Kyunghee Girls High School", "address": "경희대로 26, 동대문구" },
+      "geometry": { "type": "Point", "coordinates": [127.05106824354226, 37.595083763460934] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "대광고등학교", "type": "고", "name_en": "Daegwang High School", "address": "안암로 6, 동대문구" },
+      "geometry": { "type": "Point", "coordinates": [127.02441306156786, 37.577595004545316] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "정암미용고등학교", "type": "고", "name_en": "Daegwang High School", "address": "안암로 6, 동대문구" },
+      "geometry": { "type": "Point", "coordinates": [127.047209103701, 37.5821227010138] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "서울정화고등학교", "type": "고", "name_en": "Seoul Jeonghwa High School", "address": "홍릉로15길 50, 동대문구" },
+      "geometry": { "type": "Point", "coordinates": [127.04079298920415, 37.58594269098069] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "청량고등학교", "type": "고", "name_en": "Cheongnyang High School", "address": "왕산로 303, 동대문구" },
+      "geometry": { "type": "Point", "coordinates": [127.05080587851702, 37.5880831686567] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "휘경여자고등학교", "type": "고", "name_en": "Hwigyeong Girls High School", "address": "한천로 247, 동대문구" },
+      "geometry": { "type": "Point", "coordinates": [127.06736371900963, 37.58384922415026] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "휘봉고등학교", "type": "고", "name_en": "Hwibong High School", "address": "한천로 290, 동대문구" },
+      "geometry": { "type": "Point", "coordinates": [127.06896234565708, 37.58631702168759] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "서울반도체고등학교 (구 휘경공업고등학교)", "type": "고", "name_en": "Seoul Semiconductor High School (formerly Hwigyeong Technical)", "address": "겸재로 21, 동대문구" },
+      "geometry": { "type": "Point", "coordinates": [127.0697366586386, 37.5849830973485] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "경희대", "type": "대", "name_en": "Seoul Semiconductor High School (formerly Hwigyeong Technical)", "address": "겸재로 21, 동대문구" },
+      "geometry": { "type": "Point", "coordinates": [127.05168398624433, 37.597182805227355] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "한국외대", "type": "대", "name_en": "Seoul Semiconductor High School (formerly Hwigyeong Technical)", "address": "겸재로 21, 동대문구" },
+      "geometry": { "type": "Point", "coordinates": [127.05783296804977, 37.597490794361725] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "고려대", "type": "대", "name_en": "Seoul Semiconductor High School (formerly Hwigyeong Technical)", "address": "겸재로 21, 동대문구" },
+      "geometry": { "type": "Point", "coordinates": [127.03564322315266, 37.58955283393411] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "서울시립대", "type": "대", "name_en": "Seoul Semiconductor High School (formerly Hwigyeong Technical)", "address": "겸재로 21, 동대문구" },
+      "geometry": { "type": "Point", "coordinates": [127.05773263046807, 37.58487244969246] }
+    },
+        {
+      "type": "Feature",
+      "properties": { "name": "한국예술종합학교", "type": "대", "name_en": "Seoul Semiconductor High School (formerly Hwigyeong Technical)", "address": "겸재로 21, 동대문구" },
+      "geometry": { "type": "Point", "coordinates": [127.05768899128635, 37.601675966966795] }
+    },
+        {
+      "type": "Feature",
+      "properties": { "name": "KAIST 서울캠퍼스", "type": "대", "name_en": "Seoul Semiconductor High School (formerly Hwigyeong Technical)", "address": "겸재로 21, 동대문구" },
+      "geometry": { "type": "Point", "coordinates": [127.04671008227942, 37.59267091093481] }
+    },
+            {
+      "type": "Feature",
+      "properties": { "name": "삼육보건대학교", "type": "대", "name_en": "Seoul Semiconductor High School (formerly Hwigyeong Technical)", "address": "겸재로 21, 동대문구" },
+      "geometry": { "type": "Point", "coordinates": [127.06557657675864, 37.58898588920008] }
+    }
+  ]
+}
